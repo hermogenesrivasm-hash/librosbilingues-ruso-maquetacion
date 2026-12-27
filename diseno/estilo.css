@@ -1,0 +1,14 @@
+/* Estilo para lector e-ink (Boox). Pegar en Calibre: Convertir > Aspecto > Estilos > CSS adicional */
+body{font-family:"PT Serif",serif;line-height:1.45;margin:0 .6em;text-align:left}
+h1,h2{text-align:center;font-weight:700;margin:1.4em 0 .6em;page-break-after:avoid}
+h2{font-size:1.25em}
+p.ru{font-weight:700;margin:.9em 0 .15em;text-indent:0;color:#000}
+p.es{font-style:italic;margin:0 0 .9em 0;color:#222}
+.small{font-size:.85em}
+.tp{text-align:center;margin-top:20%}
+.tp .au{letter-spacing:.15em;font-size:.9em}
+.tp .t1{font-size:2em;font-weight:700;margin:.6em 0 .2em}
+.tp .t2{font-style:italic;font-size:1.2em}
+a.nr{color:inherit;text-decoration:underline dotted}
+a.nr:link,a.nr:visited,a.nr:active,a.nr:focus{color:inherit;text-decoration:underline dotted}
+.entry{margin:.5em 0}

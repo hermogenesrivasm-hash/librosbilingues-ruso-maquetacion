@@ -1,0 +1,10 @@
+partes_epub.py - encabezados de parte (division de Barcelo) para tu EPUB de Picnic
+Requiere Python 3 (sin librerias extra). Se ejecuta en tu ordenador.
+
+1) Parte 1 (siempre):
+   python3 partes_epub.py Picnic.epub Picnic_partes.epub
+2) Cuando llegue mas texto, parte 2 antes del pasaje 120 (pasaje 1 = primer par ruso/espanol tras el encabezado de la parte 1):
+   python3 partes_epub.py Picnic.epub Picnic_partes.epub --parte 2 --antes-de 120
+   Partes 2 y 4 tienen titulo ya incluido. Para la 3, copia el titulo de tu libro:
+   --parte 3 --antes-de N --titulo-es "..." --titulo-ru "..."
+Tambien cambia "Shujart" por "Shuhart" en el texto en espanol. No modifica el original.
